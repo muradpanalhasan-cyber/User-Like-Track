@@ -1,5 +1,4 @@
 pyTelegramBotAPI
-pip install telebot
 requests
 urllib3
 certifi
